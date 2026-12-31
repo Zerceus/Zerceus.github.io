@@ -1,0 +1,294 @@
+{
+  "building": [
+    {
+      "name": "Final Boss",
+      "status": "Playable, still building",
+      "size": "big",
+      "bg": "#4d1745",
+      "ink": "#ffffff",
+      "layout": "phones",
+      "text": "A one-thumb phone game where you are the villain. Heroes climb your tower one at a time, and each has read what the last one wrote about your habits. So you stop being predictable, or pretend to be.",
+      "facts": [
+        "8 attacks, 5 traps and 10 kinds of hero",
+        "Art, sound and music are all made in code",
+        "Works offline, with an Android build"
+      ],
+      "stack": [
+        "TypeScript",
+        "Phaser",
+        "Capacitor"
+      ],
+      "images": [
+        [
+          "img/fb-note.webp",
+          "A coward hero holding a note about the boss's habits"
+        ],
+        [
+          "img/fb-fight.webp",
+          "A knight facing the boss on a wooden stage"
+        ],
+        [
+          "img/fb-choice.webp",
+          "Choosing one of three upgrades between fights"
+        ]
+      ]
+    },
+    {
+      "name": "Nihongo Quest",
+      "status": "Playable",
+      "size": "big",
+      "bg": "#bd3520",
+      "ink": "#ffffff",
+      "layout": "stack",
+      "text": "A browser game that takes a complete beginner from あ to a day out in Tokyo. Each lesson lights a lantern on the road, and a spirit guards the end of every region.",
+      "facts": [
+        "10 regions, 117 lessons and 10 bosses",
+        "539 words, 64 grammar points and 80 kanji",
+        "No account needed, and it runs offline"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "images": [
+        [
+          "img/nq-map.webp",
+          "The lantern road map with lessons and a boss gate"
+        ],
+        [
+          "img/nq-boss.webp",
+          "A boss fight that asks where a spirit is hiding"
+        ]
+      ]
+    },
+    {
+      "name": "Meeting point finder",
+      "status": "First phase working",
+      "size": "half",
+      "bg": "#0f5fc0",
+      "ink": "#ffffff",
+      "layout": "crop",
+      "text": "For friends spread across KL, Selangor and Putrajaya. Everyone enters a starting point, and it lists five real places to meet, fairest first. Travel times are estimates for now.",
+      "facts": [
+        "No server, no API key, nothing saved"
+      ],
+      "stack": [
+        "Angular",
+        "Leaflet",
+        "OpenStreetMap"
+      ],
+      "images": [
+        [
+          "img/kl.webp",
+          "Ranked places with each person's travel time"
+        ]
+      ]
+    },
+    {
+      "name": "Nooklings",
+      "status": "Playable on Windows",
+      "size": "half",
+      "bg": "#9ed8cf",
+      "ink": "#0a1230",
+      "layout": "pixels",
+      "text": "A pixel monster that lives on your desktop. Hatch it, feed it, train it and battle with it. How you raise it decides what it becomes.",
+      "facts": [
+        "12 families and 108 original monsters"
+      ],
+      "stack": [
+        "Electron",
+        "JavaScript"
+      ],
+      "images": [
+        [
+          "img/nooklings.png",
+          "Six fully grown pixel monsters"
+        ]
+      ]
+    },
+    {
+      "name": "Gremlin",
+      "status": "Working",
+      "size": "half",
+      "bg": "#ff8f78",
+      "ink": "#0a1230",
+      "layout": "crop",
+      "text": "A command-line robot that explores your web app and tries to break it, then writes the shortest steps that repeat each failure, with a video and a failing test.",
+      "facts": [
+        "Found 49% of planted bugs in the apps it was built with, 27% in apps it had never seen"
+      ],
+      "stack": [
+        "TypeScript",
+        "Playwright"
+      ],
+      "images": [
+        [
+          "img/gremlin.webp",
+          "A Gremlin report listing two failures you can repeat"
+        ]
+      ]
+    },
+    {
+      "name": "Filesmith",
+      "status": "Working",
+      "size": "half",
+      "bg": "#c5b8f5",
+      "ink": "#0a1230",
+      "layout": "crop",
+      "text": "Converts files, edits PDFs and edits images to the exact pixel. It runs on your own computer, so nothing is uploaded to another service.",
+      "facts": [
+        "Handles documents, spreadsheets, images, audio and video"
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PyMuPDF"
+      ],
+      "images": [
+        [
+          "img/filesmith.webp",
+          "Cropping an icon in the Filesmith image editor"
+        ]
+      ]
+    },
+    {
+      "name": "Jarlight",
+      "status": "Working on Windows",
+      "size": "wide",
+      "bg": "#f2f3f5",
+      "ink": "#1b1026",
+      "layout": "jars",
+      "text": "A glass jar for the corner of your desktop with a tiny living world inside that moves to your music. It hears only the apps you choose, and never opens the microphone or uses the network.",
+      "facts": [
+        "Six worlds, one exe, nothing to install"
+      ],
+      "stack": [
+        "C#",
+        ".NET 10",
+        "SkiaSharp"
+      ],
+      "images": [
+        [
+          "img/jarlight.webp",
+          "Six glass jars, each with a tiny world: meadow, sea, snow, volcano, floating islands and desert"
+        ]
+      ]
+    }
+  ],
+  "past": [
+    {
+      "name": "TRACE",
+      "text": "Paste an error and it rebuilds how the failure happened, step by step, then suggests the smallest fix and tests to keep it fixed. Built with IBM Bob.",
+      "stack": "React, TypeScript",
+      "links": [
+        [
+          "Code",
+          "https://github.com/Zerceus/TRACE"
+        ]
+      ],
+      "image": [
+        "img/trace.webp",
+        "TRACE showing a root cause and the steps that led to an error"
+      ]
+    },
+    {
+      "name": "WhiteSoul",
+      "text": "A VR game for Meta Quest. Protect a crystal from slimes with a sword. Team assignment.",
+      "stack": "Unity, C#",
+      "links": [
+        [
+          "Gameplay",
+          "https://youtu.be/2EgB8b9egvw"
+        ],
+        [
+          "Code",
+          "https://github.com/Zerceus/WhiteSoul"
+        ]
+      ],
+      "image": [
+        "img/whitesoul.webp",
+        "Angry white slimes with rabbit ears charging at a sword"
+      ]
+    },
+    {
+      "name": "Survival Hideouts",
+      "text": "A first-person zombie survival game with quests, weapons and a giant titan to bring down.",
+      "stack": "Unity, C#",
+      "links": [
+        [
+          "Trailer",
+          "https://youtu.be/mbB7URxN0og"
+        ],
+        [
+          "Code",
+          "https://github.com/Zerceus/Survival-Hideouts"
+        ]
+      ],
+      "image": [
+        "img/survival.webp",
+        "A zombie beside a warehouse at night"
+      ]
+    },
+    {
+      "name": "3D Robot",
+      "text": "A textured robot modelled entirely in code. Team assignment for a graphics programming course.",
+      "stack": "C++, OpenGL",
+      "image": [
+        "img/robot.webp",
+        "A gold robot with jointed arms and a white chest plate"
+      ],
+      "links": [
+        [
+          "Code",
+          "https://github.com/Zerceus/Graphic-Programming"
+        ]
+      ]
+    },
+    {
+      "name": "Durian Marketplace",
+      "text": "A Web3 marketplace linking durian farmers, distributors, retailers and buyers. Team assignment.",
+      "stack": "Solidity",
+      "links": [
+        [
+          "Code",
+          "https://github.com/Zerceus/BlockchainAssignment"
+        ]
+      ],
+      "image": [
+        "img/durian.webp",
+        "The Durians Blockchain home page"
+      ]
+    },
+    {
+      "name": "GetGood",
+      "text": "A tuition app where tutors offer online or in-person classes. Team assignment.",
+      "stack": "Kotlin, Android",
+      "links": [
+        [
+          "Code",
+          "https://github.com/Zerceus/GetGood"
+        ]
+      ],
+      "image": [
+        "img/getgood.webp",
+        "The GetGood app logo"
+      ]
+    },
+    {
+      "name": "Interactive Exhibition",
+      "text": "Final-year project. An exhibition of schools and their achievements that visitors explore with a motion capture device.",
+      "stack": "Unity",
+      "links": [
+        [
+          "Code",
+          "https://github.com/Zerceus/InteractiveExhibition"
+        ]
+      ],
+      "image": [
+        "img/exhibition.webp",
+        "A large old tree in a glowing blue forest, from the exhibition scene"
+      ]
+    }
+  ]
+}
