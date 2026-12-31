@@ -153,6 +153,52 @@
       ]
     },
     {
+      "name": "Character Vault",
+      "status": "Working",
+      "size": "half",
+      "bg": "#5a3dc4",
+      "ink": "#ffffff",
+      "layout": "crop",
+      "text": "A home for a made-up world: its characters, factions, powers, places and eras. It keeps track of how everything relates and when everything happened.",
+      "facts": [
+        "Every record on one star map, and every date on one timeline"
+      ],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Postgres"
+      ],
+      "images": [
+        [
+          "img/vault.webp",
+          "A glowing tower timeline with characters and eras branching off each side"
+        ]
+      ]
+    },
+    {
+      "name": "Workbench",
+      "status": "Working",
+      "size": "half",
+      "bg": "#1f6f5c",
+      "ink": "#ffffff",
+      "layout": "crop",
+      "text": "A small code editor that runs on your own computer, with files, git changes and a shell, and your own Claude Code beside them.",
+      "facts": [
+        "Only listens on this computer, and never sees your login"
+      ],
+      "stack": [
+        "JavaScript",
+        "Node.js",
+        "Monaco"
+      ],
+      "images": [
+        [
+          "img/workbench.webp",
+          "Workbench with a file open, a shell below it and Claude Code on the right"
+        ]
+      ]
+    },
+    {
       "name": "Jarlight",
       "status": "Working on Windows",
       "size": "wide",
