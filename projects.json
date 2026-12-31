@@ -63,6 +63,35 @@
       ]
     },
     {
+      "name": "The Smoke",
+      "status": "Playable",
+      "size": "big",
+      "bg": "#f4adc2",
+      "ink": "#0a1230",
+      "layout": "stack",
+      "text": "An online card game for four players in two secret teams. One player calls how many tricks they will win, then names a card to choose a partner without knowing who holds it.",
+      "facts": [
+        "Play with friends using a 4-letter code, or fill the seats with bots",
+        "Voice and text chat at the table",
+        "Works on desktop and phone"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Socket.IO"
+      ],
+      "images": [
+        [
+          "img/smoke-table.webp",
+          "Four players around a blue card table in the middle of a trick"
+        ],
+        [
+          "img/smoke-result.webp",
+          "The end of a round, with both secret teams revealed"
+        ]
+      ]
+    },
+    {
       "name": "Meeting point finder",
       "status": "First phase working",
       "size": "half",
